@@ -1,0 +1,12 @@
+customer_segment,customer_count,avg_recency_days,avg_frequency,avg_monetary,total_segment_revenue,revenue_share_pct
+Champions,1343,18.9,16.6,8897.3,11949074.51,68.77
+Loyal Customers,1094,74.2,6.1,2270.44,2483859.08,14.3
+At Risk,833,367.8,4.9,1938.83,1615045.81,9.3
+Potential Loyalists,424,25.1,2.3,958.37,406350.88,2.34
+Cant Lose Them,242,415.9,1.6,1280.3,309833.66,1.78
+Promising,386,106.2,1.4,523.09,201912.33,1.16
+Lost,769,562.4,1.1,243.65,187368.39,1.08
+About to Sleep,508,320.4,1.2,263.95,134088.2,0.77
+Recent Customers,173,28.2,1.0,251.88,43575.04,0.25
+Need Attention,95,115.0,3.1,409.48,38900.2,0.22
+Others,11,126.5,6.7,436.01,4796.15,0.03

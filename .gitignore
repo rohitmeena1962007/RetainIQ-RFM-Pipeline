@@ -1,0 +1,23 @@
+# Data archives & generated raw/cleaned CSV files
+data/*.zip
+data/*.xlsx
+data/*.csv
+!data/.gitkeep
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Database dumps / temp files
+*.sqlite3
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
